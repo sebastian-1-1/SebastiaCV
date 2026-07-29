@@ -1,4 +1,380 @@
-<h1>Nombre: Segura Parra Joarthon Sebastián </h1>
-<h2> Edad: 18 </h2>
-<h3> Dirección: Cotopaxi</h3>
-<h4>Email: joarthon.segura5543@utc.edu.ec</h4>
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Hoja de vida web profesional de Sebastián Segura, desarrollador frontend y diseñador UX/UI en formación." />
+    <meta name="keywords" content="cv, hoja de vida, portafolio, frontend, Sebastián Segura" />
+    <meta property="og:title" content="Sebastián Segura | CV Web Profesional" />
+    <meta property="og:description" content="Diseño moderno y responsivo para presentar formación, experiencia, proyectos y contacto." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="img/profile-placeholder.png" />
+    <title>Sebastián Segura | CV Web Profesional</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                500: '#2563eb',
+                600: '#1d4ed8',
+                700: '#1e40af'
+              }
+            }
+          }
+        }
+      };
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="min-h-screen">
+    <header class="sticky top-0 z-50">
+      <nav class="navbar px-4 py-3">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+          <a href="#hero" class="font-semibold tracking-wide text-lg">Sebastián Segura</a>
+          <button id="themeToggle" class="btn-outline rounded-full px-3 py-2 text-sm" aria-pressed="false" aria-label="Cambiar tema">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="relative overflow-hidden py-20 lg:py-28">
+        <div class="hero-glow"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1.2fr_0.8fr] gap-10 items-center">
+          <div class="reveal relative z-10">
+            <p class="text-sm uppercase tracking-[0.3em] text-brand-500 font-semibold">Desarrollador Frontend</p>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mt-3 leading-tight">Soy Sebastián Segura</h1>
+            <p class="text-xl text-slate-500 dark:text-slate-400 mt-4">Cargo editable — Profesional en formación con enfoque en diseño web, experiencia de usuario y desarrollo moderno.</p>
+            <p class="mt-5 max-w-2xl text-base text-slate-600 dark:text-slate-300">Aquí puedes describir tus fortalezas, intereses y propuesta de valor. Completar posteriormente con un texto profesional más detallado.</p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="#contact" class="btn-primary text-white rounded-full px-6 py-3 font-medium">Contactar</a>
+              <a href="#" class="btn-outline rounded-full px-6 py-3 font-medium">Descargar CV PDF</a>
+            </div>
+          </div>
+
+          <div class="hero-card reveal relative z-10">
+            <div class="card-surface p-6 sm:p-8">
+              <img src="img/profile-placeholder.png" alt="Fotografía profesional pendiente" class="w-full h-80 object-cover rounded-3xl border border-slate-200 dark:border-slate-700" />
+              <div class="mt-6">
+                <h2 class="text-2xl font-semibold">Información personal</h2>
+                <ul class="mt-4 space-y-3 text-sm">
+                  <li><i class="fa-solid fa-user text-brand-500 mr-2"></i> Sebastián Segura</li>
+                  <li><i class="fa-solid fa-cake-candles text-brand-500 mr-2"></i> 18 años</li>
+                  <li><i class="fa-solid fa-location-dot text-brand-500 mr-2"></i> Cotopaxi</li>
+                  <li><i class="fa-solid fa-envelope text-brand-500 mr-2"></i> joarthon.segura5543@utc.edu.ec</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="reveal card-surface p-8 lg:p-10">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <p class="text-sm uppercase tracking-[0.3em] text-brand-500 font-semibold">Acerca de mí</p>
+                <h2 class="text-3xl font-semibold mt-2">Perfil profesional y objetivos</h2>
+              </div>
+            </div>
+            <div class="mt-8 grid lg:grid-cols-3 gap-6">
+              <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6">
+                <h3 class="font-semibold text-lg">Perfil profesional</h3>
+                <p class="mt-3 text-slate-600 dark:text-slate-300">Completar posteriormente con una descripción sólida de tus habilidades y experiencia.</p>
+              </div>
+              <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6">
+                <h3 class="font-semibold text-lg">Objetivos</h3>
+                <p class="mt-3 text-slate-600 dark:text-slate-300">Agregar información sobre metas académicas, laborales o personales.</p>
+              </div>
+              <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6">
+                <h3 class="font-semibold text-lg">Intereses</h3>
+                <p class="mt-3 text-slate-600 dark:text-slate-300">Pendiente de actualización con temas, tecnologías o áreas de interés.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="stats" class="py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-6">
+          <div class="reveal card-surface p-6 text-center">
+            <p class="text-4xl font-bold text-brand-500" data-count="8" data-suffix="+">0</p>
+            <p class="mt-2 text-slate-600 dark:text-slate-300">Proyectos desarrollados</p>
+          </div>
+          <div class="reveal card-surface p-6 text-center">
+            <p class="text-4xl font-bold text-brand-500" data-count="4" data-suffix="+">0</p>
+            <p class="mt-2 text-slate-600 dark:text-slate-300">Años de aprendizaje</p>
+          </div>
+          <div class="reveal card-surface p-6 text-center">
+            <p class="text-4xl font-bold text-brand-500" data-count="10" data-suffix="+">0</p>
+            <p class="mt-2 text-slate-600 dark:text-slate-300">Tecnologías exploradas</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="reveal">
+            <p class="text-sm uppercase tracking-[0.3em] text-brand-500 font-semibold">Formación académica</p>
+            <h2 class="text-3xl font-semibold mt-2">Trayectoria educativa</h2>
+          </div>
+          <div class="mt-10 space-y-8">
+            <div class="reveal card-surface p-7 timeline-item">
+              <h3 class="text-xl font-semibold">Institución — Carrera</h3>
+              <p class="text-sm text-brand-500 mt-1">2022 — 2026</p>
+              <p class="mt-3 text-slate-600 dark:text-slate-300">Descripción de la formación académica. Agregar información sobre especialización, proyectos o reconocimientos.</p>
+            </div>
+            <div class="reveal card-surface p-7 timeline-item">
+              <h3 class="text-xl font-semibold">Institución secundaria o técnica</h3>
+              <p class="text-sm text-brand-500 mt-1">2018 — 2022</p>
+              <p class="mt-3 text-slate-600 dark:text-slate-300">Completar posteriormente con detalles importantes, cursos o logros destacados.</p>
+            </div>
+            <div class="reveal card-surface p-7 timeline-item">
+              <h3 class="text-xl font-semibold">Cursos y certificaciones</h3>
+              <p class="text-sm text-brand-500 mt-1">2023 — 2025</p>
+              <p class="mt-3 text-slate-600 dark:text-slate-300">Agregar información sobre formaciones complementarias, talleres o diplomados.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="reveal">
+            <p class="text-sm uppercase tracking-[0.3em] text-brand-500 font-semibold">Experiencia</p>
+            <h2 class="text-3xl font-semibold mt-2">Experiencia laboral y práctica profesional</h2>
+          </div>
+          <div class="mt-10 grid lg:grid-cols-2 gap-6">
+            <article class="reveal card-surface p-7">
+              <h3 class="text-xl font-semibold">Empresa Ejemplo</h3>
+              <p class="text-sm text-brand-500 mt-1">Cargo — 2024 / Presente</p>
+              <ul class="mt-4 space-y-2 text-slate-600 dark:text-slate-300">
+                <li><i class="fa-solid fa-circle-check text-brand-500 mr-2"></i> Función principal: Agregar información.</li>
+                <li><i class="fa-solid fa-circle-check text-brand-500 mr-2"></i> Logro: Pendiente de actualización.</li>
+                <li><i class="fa-solid fa-circle-check text-brand-500 mr-2"></i> Herramientas: Completar posteriormente.</li>
+              </ul>
+            </article>
+            <article class="reveal card-surface p-7">
+              <h3 class="text-xl font-semibold">Startup o práctica profesional</h3>
+              <p class="text-sm text-brand-500 mt-1">Cargo — 2023 / 2024</p>
+              <ul class="mt-4 space-y-2 text-slate-600 dark:text-slate-300">
+                <li><i class="fa-solid fa-circle-check text-brand-500 mr-2"></i> Funciones: Agregar información.</li>
+                <li><i class="fa-solid fa-circle-check text-brand-500 mr-2"></i> Logros: Completar posteriormente.</li>
+                <li><i class="fa-solid fa-circle-check text-brand-500 mr-2"></i> Colaboraciones: Pendiente de actualización.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-8">
+          <div class="reveal card-surface p-7">
+            <p class="text-sm uppercase tracking-[0.3em] text-brand-500 font-semibold">Habilidades técnicas</p>
+            <h2 class="text-3xl font-semibold mt-2">Competencias y dominio</h2>
+            <div class="mt-8 space-y-5">
+              <div>
+                <div class="flex justify-between text-sm mb-2"><span>HTML</span><span>90%</span></div>
+                <div class="progress-bar"><div class="progress-fill" data-value="90"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm mb-2"><span>CSS</span><span>85%</span></div>
+                <div class="progress-bar"><div class="progress-fill" data-value="85"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm mb-2"><span>JavaScript</span><span>80%</span></div>
+                <div class="progress-bar"><div class="progress-fill" data-value="80"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm mb-2"><span>Python</span><span>75%</span></div>
+                <div class="progress-bar"><div class="progress-fill" data-value="75"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm mb-2"><span>Java</span><span>65%</span></div>
+                <div class="progress-bar"><div class="progress-fill" data-value="65"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm mb-2"><span>C#</span><span>60%</span></div>
+                <div class="progress-bar"><div class="progress-fill" data-value="60"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal card-surface p-7">
+            <p class="text-sm uppercase tracking-[0.3em] text-brand-500 font-semibold">Habilidades blandas</p>
+            <h2 class="text-3xl font-semibold mt-2">Atributos profesionales</h2>
+            <div class="mt-8 grid sm:grid-cols-2 gap-4">
+              <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-4"><i class="fa-solid fa-users text-brand-500 text-xl"></i><h3 class="font-semibold mt-3">Trabajo en equipo</h3><p class="text-sm text-slate-600 dark:text-slate-300">Agregar información.</p></div>
+              <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-4"><i class="fa-solid fa-user-tie text-brand-500 text-xl"></i><h3 class="font-semibold mt-3">Liderazgo</h3><p class="text-sm text-slate-600 dark:text-slate-300">Completar posteriormente.</p></div>
+              <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-4"><i class="fa-solid fa-comments text-brand-500 text-xl"></i><h3 class="font-semibold mt-3">Comunicación</h3><p class="text-sm text-slate-600 dark:text-slate-300">Pendiente de actualización.</p></div>
+              <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-4"><i class="fa-solid fa-lightbulb text-brand-500 text-xl"></i><h3 class="font-semibold mt-3">Creatividad</h3><p class="text-sm text-slate-600 dark:text-slate-300">Agregar información.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="reveal">
+            <p class="text-sm uppercase tracking-[0.3em] text-brand-500 font-semibold">Proyectos</p>
+            <h2 class="text-3xl font-semibold mt-2">Portafolio destacado</h2>
+          </div>
+          <div class="mt-10 grid md:grid-cols-2 xl:grid-cols-3 gap-6">
+            <article class="reveal card-surface overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Proyecto web ejemplo" class="h-48 w-full object-cover" />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold">Proyecto web 1</h3>
+                <p class="mt-3 text-slate-600 dark:text-slate-300">Descripción breve del proyecto. Completar posteriormente con tecnología, impacto y contexto.</p>
+                <div class="mt-4 flex flex-wrap gap-2">
+                  <span class="rounded-full bg-slate-100 dark:bg-slate-800 px-3 py-1 text-sm">HTML</span>
+                  <span class="rounded-full bg-slate-100 dark:bg-slate-800 px-3 py-1 text-sm">CSS</span>
+                </div>
+                <div class="mt-5 flex gap-3">
+                  <a href="#" class="btn-outline rounded-full px-4 py-2 text-sm">GitHub</a>
+                  <a href="#" class="btn-primary text-white rounded-full px-4 py-2 text-sm">Demo</a>
+                </div>
+              </div>
+            </article>
+            <article class="reveal card-surface overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80" alt="Aplicación ejemplo" class="h-48 w-full object-cover" />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold">Proyecto web 2</h3>
+                <p class="mt-3 text-slate-600 dark:text-slate-300">Agregar información sobre funcionalidad, reto y solución implementada.</p>
+                <div class="mt-4 flex flex-wrap gap-2">
+                  <span class="rounded-full bg-slate-100 dark:bg-slate-800 px-3 py-1 text-sm">JavaScript</span>
+                  <span class="rounded-full bg-slate-100 dark:bg-slate-800 px-3 py-1 text-sm">Tailwind</span>
+                </div>
+                <div class="mt-5 flex gap-3">
+                  <a href="#" class="btn-outline rounded-full px-4 py-2 text-sm">GitHub</a>
+                  <a href="#" class="btn-primary text-white rounded-full px-4 py-2 text-sm">Demo</a>
+                </div>
+              </div>
+            </article>
+            <article class="reveal card-surface overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?auto=format&fit=crop&w=900&q=80" alt="Diseño UI ejemplo" class="h-48 w-full object-cover" />
+              <div class="p-6">
+                <h3 class="text-xl font-semibold">Proyecto web 3</h3>
+                <p class="mt-3 text-slate-600 dark:text-slate-300">Pendiente de actualización con detalle del proceso creativo y técnico.</p>
+                <div class="mt-4 flex flex-wrap gap-2">
+                  <span class="rounded-full bg-slate-100 dark:bg-slate-800 px-3 py-1 text-sm">Figma</span>
+                  <span class="rounded-full bg-slate-100 dark:bg-slate-800 px-3 py-1 text-sm">UX/UI</span>
+                </div>
+                <div class="mt-5 flex gap-3">
+                  <a href="#" class="btn-outline rounded-full px-4 py-2 text-sm">GitHub</a>
+                  <a href="#" class="btn-primary text-white rounded-full px-4 py-2 text-sm">Demo</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="certifications" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="reveal">
+            <p class="text-sm uppercase tracking-[0.3em] text-brand-500 font-semibold">Certificaciones</p>
+            <h2 class="text-3xl font-semibold mt-2">Logros y formación continua</h2>
+          </div>
+          <div class="mt-10 grid md:grid-cols-2 xl:grid-cols-3 gap-6">
+            <div class="reveal card-surface p-6">
+              <h3 class="text-lg font-semibold">Certificación 1</h3>
+              <p class="mt-2 text-slate-600 dark:text-slate-300">Institución — Fecha</p>
+              <a href="#" class="mt-4 inline-flex items-center text-brand-500 font-medium"><i class="fa-solid fa-arrow-up-right-from-square mr-2"></i>Visualizar</a>
+            </div>
+            <div class="reveal card-surface p-6">
+              <h3 class="text-lg font-semibold">Certificación 2</h3>
+              <p class="mt-2 text-slate-600 dark:text-slate-300">Institución — Fecha</p>
+              <a href="#" class="mt-4 inline-flex items-center text-brand-500 font-medium"><i class="fa-solid fa-arrow-up-right-from-square mr-2"></i>Visualizar</a>
+            </div>
+            <div class="reveal card-surface p-6">
+              <h3 class="text-lg font-semibold">Certificación 3</h3>
+              <p class="mt-2 text-slate-600 dark:text-slate-300">Institución — Fecha</p>
+              <a href="#" class="mt-4 inline-flex items-center text-brand-500 font-medium"><i class="fa-solid fa-arrow-up-right-from-square mr-2"></i>Visualizar</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="languages" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-8">
+          <div class="reveal card-surface p-7">
+            <p class="text-sm uppercase tracking-[0.3em] text-brand-500 font-semibold">Idiomas</p>
+            <h2 class="text-3xl font-semibold mt-2">Dominio lingüístico</h2>
+            <div class="mt-8 space-y-5">
+              <div>
+                <div class="flex justify-between text-sm mb-2"><span>Español</span><span>Nativo</span></div>
+                <div class="progress-bar"><div class="progress-fill" data-value="100"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm mb-2"><span>Inglés</span><span>Intermedio</span></div>
+                <div class="progress-bar"><div class="progress-fill" data-value="70"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="reveal card-surface p-7">
+            <p class="text-sm uppercase tracking-[0.3em] text-brand-500 font-semibold">Contacto</p>
+            <h2 class="text-3xl font-semibold mt-2">Canales de comunicación</h2>
+            <ul class="mt-8 space-y-4 text-slate-600 dark:text-slate-300">
+              <li><i class="fa-solid fa-envelope text-brand-500 mr-2"></i> joarthon.segura5543@utc.edu.ec</li>
+              <li><i class="fa-solid fa-phone text-brand-500 mr-2"></i> Teléfono: Completar posteriormente</li>
+              <li><i class="fa-solid fa-location-dot text-brand-500 mr-2"></i> Dirección: Cotopaxi</li>
+              <li><i class="fa-brands fa-linkedin text-brand-500 mr-2"></i> LinkedIn: Pendiente de actualización</li>
+              <li><i class="fa-brands fa-github text-brand-500 mr-2"></i> GitHub: Pendiente de actualización</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[0.8fr_1.2fr] gap-8">
+          <div class="reveal card-surface p-7">
+            <p class="text-sm uppercase tracking-[0.3em] text-brand-500 font-semibold">Formulario</p>
+            <h2 class="text-3xl font-semibold mt-2">Hablemos</h2>
+            <p class="mt-4 text-slate-600 dark:text-slate-300">Completa este formulario para enviar un mensaje de contacto. No se implementa backend, solo una interacción visual.</p>
+          </div>
+          <div class="reveal card-surface p-7">
+            <form class="space-y-4">
+              <div>
+                <label for="name" class="block text-sm font-medium mb-2">Nombre</label>
+                <input id="name" type="text" class="w-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-transparent px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500" placeholder="Tu nombre" />
+              </div>
+              <div>
+                <label for="email" class="block text-sm font-medium mb-2">Email</label>
+                <input id="email" type="email" class="w-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-transparent px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500" placeholder="tu@email.com" />
+              </div>
+              <div>
+                <label for="message" class="block text-sm font-medium mb-2">Mensaje</label>
+                <textarea id="message" rows="5" class="w-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-transparent px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500" placeholder="Escribe tu mensaje"></textarea>
+              </div>
+              <button type="submit" class="btn-primary text-white rounded-full px-6 py-3 font-medium">Enviar</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-200 dark:border-slate-800 py-8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-sm text-slate-600 dark:text-slate-300">© <span id="year"></span> Sebastián Segura. Todos los derechos reservados.</p>
+        <div class="flex gap-4 text-slate-600 dark:text-slate-300">
+          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <button id="backToTop" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
